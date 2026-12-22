@@ -1,0 +1,6 @@
+id,name,kind,maker,url,found_in,note
+acm-digital-library,ACM Digital Library,source,ACM,,discovery.md,"general computing library, listed here only as the route to CCS papers; cyber is arguable. The report links a library note, not the library itself"
+awesome-list,awesome (main list),source,sindresorhus,https://github.com/sindresorhus/awesome/blob/main/pull_request_template.md,discovery.md,general list of lists; the only link in the report is its rules page
+github-repo-search,GitHub repository search qualifiers (docs),guide,GitHub,https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories,discovery.md,
+nist-dioptra,Dioptra,tool,NIST,https://github.com/usnistgov/dioptra,government.md,"report calls it a platform for checking AI systems, not strictly security; cyber chosen because the report is a cyber source list"
+semantic-scholar,Semantic Scholar,tool,Semantic Scholar,https://www.semanticscholar.org/faq,discovery.md,"general paper search, neither security nor software; se by the everything-else rule. Report does not name the operator"
